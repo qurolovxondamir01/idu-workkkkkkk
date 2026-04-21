@@ -1,0 +1,148 @@
+ .container {
+    margin: 40px;
+  }
+
+  .box {
+    width: 80px;
+    height: 80px;
+    display: inline-block;
+    margin: 5px;
+    color: white;
+    text-align: center;
+    line-height: 80px;
+    font-weight: bold;
+  }
+
+  .red {
+    background: red;
+  }
+
+  .green {
+    background: green;
+  }
+
+  
+  .static .box {
+    position: static;
+  }
+
+ 
+  .relative .green {
+    position: relative;
+    top: 30px;
+    left: 20px;
+  }
+
+  
+  .absolute {
+    position: relative;
+    height: 120px;
+  }
+
+  .absolute .green {
+    position: absolute;
+    margin-top: 14px;
+    margin-left: -80px;
+  }
+ .border{
+    border: 1px dashed black;
+    width: 375px;
+  }
+  .absolute .border{
+    border: 1px dashed black;
+    width: 280px;
+  }
+   
+
+.konteyner {
+    width: 600px;
+    height: 350px;
+    border: 1px solid #ccc;
+    margin: 50px auto;
+    position: relative;
+}
+
+.kvadrat {
+    width: 60px;
+    height: 60px;
+    position: absolute;
+}
+
+.red {
+    background: rgb(224, 54, 54);
+    top: 20px;
+    left: 20px;
+}
+
+.pink {
+    background: rgb(222, 13, 222);
+    top: 20px;
+    width: 100px;
+    height: 100px;
+    left: 80px;
+}
+
+.aqua {
+    background: cyan;
+    margin-top: 50px;
+}
+
+.markaz {
+    top: 120px;
+    left: 260px;
+}
+
+.och_kok {
+    background: rgb(4, 86, 114);
+}
+
+.yuqori_ong {
+    top: 20px;
+    right: 20px;
+}
+
+.kok {
+    background: blue;
+}
+
+.orta_ong {
+    top: 120px;
+    right: 20px;
+}
+
+.yashil_blok {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background-color: rgb(47, 255, 47);
+    grid-template-columns: repeat(2, 40px);
+    gap: 5px;
+    width: 120px;
+    height: 120px;
+}
+
+.yashil_blok div {
+    width: 60px;
+    height: 60px;
+    background: green;
+}
+
+.ikki {
+    margin-top: 20px;
+    margin-left: 80px;
+    width: 40px !important;
+    height: 40px !important;
+    background: rgb(26, 154, 26) !important;
+
+}
+
+.doira {
+    width: 50px;
+    height: 50px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    box-shadow: inset 0 0 0 10px cyan;
+}
